@@ -2,8 +2,7 @@ package com.ohgiraffers.aegukga;
 public class Sing {
 	public static void(String\[] args) {
 		// 4절 출력부
-                System.out.println("우리나라 만세"
-                        ");
+                System.out.println("우리나라 만세");
 
 		// 후렴구 출력부
 		System.out.println("무궁화 삼천리 화려강산" +
